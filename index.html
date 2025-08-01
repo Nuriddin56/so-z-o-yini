@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>So‘z o‘yini</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="game-container">
+      <h1>So‘zni top</h1>
+      <div class="info">
+        <p>So‘z: <span id="currentWord">boshlash</span></p>
+        <p>Vaqt: <span id="timer">5</span> soniya</p>
+        <p>Ball: <span id="score">0</span></p>
+        <p>Rekord: <span id="highScore">0</span></p>
+      </div>
+      <input
+        type="text"
+        id="wordInput"
+        placeholder="So‘zni yoz..."
+        autocomplete="off"
+      />
+      <button id="restartBtn">start & restart</button>
+      <p id="message"></p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
